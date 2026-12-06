@@ -1,0 +1,25 @@
+# Data Gaps
+
+Tracks data the project needs but has not found, cleared, or validated. Entries describe **needs and status**, not findings; do not record availability claims without registry evidence. Research owner: Antigravity. Review owner: Stephen.
+
+## Entry Fields
+`ID (GAP-###)` · Needed data · Engine/requirement · Required skill coverage · Why needed · Candidate sources (registry IDs) · Status (`Open` / `Candidate found` / `Mitigated` / `Accepted`) · Mitigation options · Impact if unresolved · Owner · Last reviewed
+
+## Initial Data Needs (all **Open**, no sources evaluated yet)
+| ID | Needed data | Engine / Req | Skill coverage needed | Status |
+|---|---|---|---|---|
+| GAP-001 | Shot-by-shot sequences with shot type, **observed placement and outcomes**; record **intended target separately — mark intent `Unknown` when not supported by the source** | Shot Behavior (FR-13) | Recreational, competitive amateur, pro | Open |
+| GAP-002 | Observed return distributions by incoming shot and player skill — used as **evidence for calibrating integrated prediction**, not as direct single-engine inputs | Integrated prediction (FR-13, FR-14a) | All levels, amateur-priority | Open |
+| GAP-003 | **Synchronized ball and player tracking** in shared court coordinates with timestamps, and annotated contact, bounce and interception events; sampling rate and quality (latency, dropout, position error) documented | Movement, Physics (FR-11, FR-12) | All levels | Open |
+| GAP-004 | Reaction time, speed and acceleration norms for relevant populations | Movement (FR-12) | Varied ages/fitness | Open |
+| GAP-005 | Anthropometrics (height, wingspan, reach) vs. performance | Movement (FR-12) | General | Open |
+| GAP-006 | Ball aerodynamics, spin and bounce measurements for pickleballs | Physics (FR-11) | n/a | Open |
+| GAP-007 | Paddle/ball contact: speed, spin and launch-angle distributions by skill | Physics/Execution (FR-11, FR-14) | All levels | Open |
+| GAP-008 | Placement accuracy and error rates by shot type and skill — **realized placement vs. intended target** (intent `Unknown` when unsupported); execution events separated from physical outcomes | Execution (FR-14) | All levels | Open |
+| GAP-009 | Rating (DUPR or equivalent) linked to match/shot data; terms of use | Profiles (FR-08) | All levels | Open |
+| GAP-010 | Amateur-vs-pro behavioral differences evidence | Shot Behavior (DR-02) | Amateur and pro | Open |
+| GAP-011 | Three distinct evidence types, tracked separately: (a) **predictive ground truth** (observed outcomes), (b) **expert tactical assessment** (SME judgments), (c) **evidence of actual performance improvement** (outcome studies of players following recommendations) | G3 validation, G5 | All levels | Open |
+
+## Notes
+- Skill-level coverage is a first-class requirement (DR-01, DR-02): pro-only data must be flagged and not assumed representative of amateurs.
+- Mitigation options are to be researched at G0; none is selected. Candidates for discussion only: new data collection, partnerships, synthetic data with stated assumptions, or restricted scope.

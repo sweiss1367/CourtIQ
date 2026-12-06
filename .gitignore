@@ -1,0 +1,59 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+dist/
+build/
+coverage/
+
+# Data and models (track references/checksums in registries, not raw files, unless approved)
+data/raw/
+data/external/
+data/interim/
+*.parquet
+*.h5
+*.hdf5
+*.ckpt
+*.pt
+*.pth
+*.onnx
+models/weights/
+datasets/
+videos/
+*.mp4
+*.mov
+
+# External repos evaluated for reuse (untrusted; never commit)
+vendor-eval/
+external/
+
+# Logs and temp
+*.log
+tmp/
+.tmp/
