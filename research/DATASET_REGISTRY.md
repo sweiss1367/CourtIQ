@@ -56,12 +56,10 @@ Provenance and licensing record for every dataset considered or used. A dataset 
 | ID | Name | Category | License | Commercial OK | Skill coverage | Status |
 |---|---|---|---|---|---|---|
 | DS-001 | NHANES Body Measures (BMX_L) | Anthropometrics | CDC general public-domain policy, exceptions to verify | Unknown for product use | General survey population, pickleball rating unavailable | A Preliminary |
-
 | DS-002 | NCHS published anthropometric reference tables | Aggregate anthropometrics | CDC public-domain policy subject to exceptions | Assess notices for intended reuse | US general population | A Preliminary |
 | DS-003 | OpenCap lab validation data without videos | Biomechanics benchmark | Bundle-specific terms Unknown | Unknown | Laboratory participants, pickleball ratings Unknown | A Preliminary |
 | DS-004 | NWS station observations | Environmental observations | NWS open-data policy | Preliminary yes per API terms | Not applicable | A Preliminary |
 | DS-005 | Tennis Abstract Match Charting Project | Shot-event data | CC BY-NC-SA 4.0 | No under stated license | Professional tennis | A Preliminary, C-Commercial Blocked |
-
 | DS-006 | BaMP pickleball clip corpus lead | Video-derived trajectories and retargeted motions | Data rights Unknown | Unknown | Rating coverage Unknown | A Preliminary, B and C Blocked pending rights evidence |
 
 ## Entries
@@ -81,7 +79,7 @@ Reviewed by Codex on 2026-12-11 from publisher documentation. All entries are un
 
 | ID | Provenance and content | Rights, collection, privacy and limitations | Proposed use and integration |
 |---|---|---|---|
-| DS-002 | [Published NCHS aggregate reference tables](https://www.cdc.gov/nchs/data/series/sr_03/sr03-050.pdf), August 2021–August 2023 NHANES; [publisher summary](https://www.cdc.gov/nchs/fastats/body-measurements.htm). | Published aggregates, no participant linkage proposed. CDC reuse policy requires attribution and consideration of exceptions. General population with no skill or reach measurements. | GAP-005 height reference or sensitivity bounds. Low complexity for aggregate citations; review table notices. |
+| DS-002 | [Published NCHS aggregate reference tables](https://www.cdc.gov/nchs/data/series/sr_03/sr03-050.pdf), August 2021–August 2023 NHANES; [publisher summary](https://www.cdc.gov/nchs/fastats/body-measurements.htm). | Published aggregates, no participant linkage proposed. The report notice identifies the contents as public domain, permits reproduction and requests citation. CDC’s general policy retains exceptions for separately sourced materials. General population with no skill or reach measurements. | GAP-005 height reference or sensitivity bounds. Low complexity for citing the report and its aggregate tables. |
 | DS-003 | [OpenCap SimTK project](https://simtk.org/projects/opencap), lab validation bundle without video. Publisher describes marker-based capture, force data and processed kinematics. Exact bundle release Unknown. | License, privacy and consent basis for this particular bundle Unknown. Published article terms and consent to release some separate videos do not determine downstream rights. No target doubles coverage. | GAP-003/004/005 benchmark candidate for measurement methods. Medium to high complexity, archive schema and tool dependencies Unknown. |
 | DS-004 | [NWS station observations](https://www.weather.gov/documentation/services-web-api), live station/timestamp records. | No participant data. Public API documentation states free use for any purpose; see [NWS conditions](https://www.weather.gov/disclaimer). Court-level representativeness Unknown. | GAP-006 wind and temperature context. Low to medium complexity. Station/time provenance and distance required. |
 | DS-005 | [Tennis Abstract Match Charting Project](https://github.com/JeffSackmann/tennis_MatchChartingProject), live repository documentation for crowdsourced shot-level tennis annotations. | CC BY-NC-SA 4.0 for the data. Player identifiers and underlying observation/reuse arrangements for any CourtIQ use require assessment. Commercial reuse blocked under the stated license. | GAP-001/010 schema reference only. Transfer to competitive doubles pickleball unsupported. Integration complexity Unknown. |
