@@ -31,6 +31,7 @@ Entry template: `Status · Date · Proposed by · Context · Decision/recommenda
 | D-013 | Competitive doubles evidence path and fallback | Proposed (2026-12-11) | Review | New |
 | D-014 | Predictive validation and identifiable-data safeguards | Proposed (2026-12-11) | Review | New |
 | D-015 | Minimal G1 profiling tooling | Proposed (2026-12-11) | Review | New |
+| D-016 | Q12 controls for private GitHub Free | Proposed (2026-12-11) | Independent review pending | New |
 
 ---
 
@@ -97,3 +98,29 @@ Entry template: `Status · Date · Proposed by · Context · Decision/recommenda
 ### D-015 Minimal G1 profiling tooling
 
 **Proposed decision.** Consider a pinned Python standard-library runtime for authorized G1 flat CSV, deterministic checks and provenance manifests. Verify the exact distribution, license, patch version and input schema before use. [Q14 in Project Status](PROJECT_STATUS.md#open-questions-owner-resolve-by) records the earlier Git Bash check that did not find Python and assigns runtime verification to G1 start. BMX_L is SAS transport and is outside the CSV proposal. Prefer published aggregates for the current height reference. Review any parser or conversion route as a separate dependency proposal only if an approved source requires it. D-003 continues to govern architecture. See [RES-007](../research/RESOURCE_REGISTRY.md).
+
+### D-016 Q12 controls for private GitHub Free
+
+**Status: Proposed.** Stephen selected GitHub Free and private visibility. This proposal would replace Q12’s paid branch-protection requirement with a manual merge procedure and free safeguards. D-004 independent review, Tier 3 approval, and Stephen’s exclusive merge authority continue to apply. This proposal does not change permissions, enable workflows or resolve Q12.
+
+#### Manual merge procedure
+
+1. Do all work on an authorized topic branch and open a PR targeting `main`. Every change to `main`, including a revert, goes through a PR. Direct pushes, force pushes and deletion of `main` are prohibited by project policy.
+2. Follow D-004. Claude Code reviews Codex-authored work and Codex reviews Claude Code-authored work. The review record identifies the actual reviewer, exact head SHA, findings and disposition. For shared GitHub attribution, record which tool performed the review and who posted it. Resolve review threads or explicitly record disposition before merge. Return changed content to the independent reviewer before merging. For a mechanically unchanged rebased diff, document the comparison and have the reviewer confirm the new head.
+3. Stephen checks the gate scope, findings and review record, then records explicit Tier 3 approval of the PR and exact head in the PR discussion. Merge approval for a documentation PR does not approve decisions that remain Proposed. Stephen verifies the target is `main`, the approved head is current, no blocking review items remain and the required checks for the task are recorded. If `main` changed in a way that affects the reviewed diff, reconcile it and return to review or approval as appropriate.
+4. Stephen personally merges from an authorized GitHub account. When using GitHub CLI, use its reviewed-head guard (`gh pr merge --match-head-commit <approved-sha>`). In the web UI, verify the head immediately before merging. Record the merged PR and resulting commit, and confirm that `main` points to the expected history. Agents have no standing authorization to merge.
+
+#### Free safeguards and limits
+
+| Safeguard | Use after approval | Enforcement limit |
+|---|---|---|
+| Least-privilege credentials and access inventory | Keep Stephen’s administrative credentials out of agent environments. List current collaborators and integrations, including shared-identity sessions. Use read-only access where sufficient. If topic-branch writes are needed, authorize them per task and prefer a short-lived credential scoped to this repository where available. | A GitHub credential with repository write or merge capability may still be technically able to change `main`. Repository scope does not enforce a topic-branch boundary. A shared identity can obscure who performed an action. |
+| Local pre-push guard | Optionally block updates to `refs/heads/main` in Stephen’s local checkout and in independently configured contributor checkouts. Test an allowed topic ref and a denied `main` update locally before relying on it. | Hooks apply only where installed. They can be bypassed with `--no-verify` and cannot intercept GitHub web/API changes or writes from another checkout. They do not control GitHub merges. |
+| Traceable reviews and SHA guard | Use the PR conversation for decision evidence and GitHub’s PR and commit records to reconcile changes to `main` against an approved PR. | A comment is not a server-enforced review. The CLI guard checks the PR head only. It does not enforce approvals, review conversations, base freshness, force-push prevention or exclusive merge authority. |
+| Optional advisory checks | If Stephen later authorizes CI, consider a read-only PR checklist or Markdown check using the private repository’s included Actions quota, with paid usage disabled or capped as available. Keep credentials unavailable to the job and results advisory on GitHub Free. | Checks can fail, be skipped, exceed quota or run after an unauthorized update. They do not block merges. No workflow is introduced by this proposal. |
+
+**Residual risks.** A write-capable account, app or compromised credential can bypass the process, overwrite or delete `main`, or merge after a stale review. Review metadata can be incomplete and detection may lag. If an unexpected update is found, freeze merges, preserve evidence and last known-good refs, have Stephen review access and coordinate recovery, then use a reviewed revert PR where possible. Any exceptional recovery affecting history requires Stephen’s separate authorization.
+
+**Q12 closure evidence.** Claude Code independently reviews this Codex-authored proposal under D-004. Stephen records his Tier 3 decision. Before closing Q12, attach the approved procedure and current access inventory summary without credentials, confirm the exact-head check and merge-ledger procedure in a read-only walkthrough for PR #2, and identify any enabled safeguards and their validation. Record deferred safeguards explicitly. Stephen confirms residual risk acceptance and Q12 closure separately. Historical first-push protection remains Unknown.
+
+[GitHub branch protection availability](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) · [GitHub CLI merge guard](https://cli.github.com/manual/gh_pr_merge) · [Git hooks](https://git-scm.com/docs/githooks) · [GitHub Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions)
