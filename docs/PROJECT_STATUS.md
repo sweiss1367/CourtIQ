@@ -32,7 +32,7 @@ Dataset acquisition, empirical profiling, technology selection, application impl
 **Approved G0 working scope (D-009):** competitive doubles; ≈3.5–5.0; skill-adaptive shot selection and opponent return prediction; personalized positioning recommendations; intuitive UX on four engines. Subject to G0 feasibility.
 
 **Still pending:**
-Claude Code formal independent review under D-004 and Stephen's Tier 3 approval, the evidence path for rated amateur doubles, remaining proposed requirements, acceptance-criteria refinements and G0 completion approval.
+D-004 review of the latest Stage A research additions and Stephen's Tier 3 approval, the evidence path for rated amateur doubles, remaining proposed requirements, acceptance-criteria refinements and G0 completion approval.
 
 ## Open Questions (owner, resolve by)
 | # | Question | Owner | Resolve by |
@@ -49,7 +49,7 @@ Claude Code formal independent review under D-004 and Stephen's Tier 3 approval,
 | Q10 | Accessibility measurable criteria | Stephen approves; Codex/Claude Code draft | Before G4 start |
 | Q11 | ~~Fresh-session instruction-loading verification~~ Closed 2026-12-06 (all three clients PASS; D-006) | Stephen | Closed |
 | Q13 | ~~Specify and verify D-010 corrections~~ Closed 2026-12-06 (Codex verification PASS) | Codex | Closed |
-| Q12 | GitHub change control for private GitHub Free | Stephen | **Open.** Revised [D-016](DECISION_LOG.md#d-016-q12-controls-for-private-github-free) awaits targeted D-004 review and Stephen’s decision. Proposed sequence: verify readiness before the first merge, obtain Stephen’s separate merge authorization, then verify the merge and recovery evidence before Stephen confirms closure. Live discovery baseline on 2026-12-11: `00a8842c30894a7e9e89e743a89ab2764d17e7f2`. Historical first-push protection is Unknown. |
+| Q12 | GitHub change control for private GitHub Free | Stephen | **Open.** Revised [D-016](DECISION_LOG.md#d-016-q12-controls-for-private-github-free) received a [targeted Claude Code review](https://github.com/sweiss1367/CourtIQ/pull/2#issuecomment-7629924096) at `4a1d84b` with C1–C5 resolved. Stephen’s decision and operational evidence remain pending. Proposed sequence: verify readiness before the first merge, obtain Stephen’s separate merge authorization, then verify the merge and recovery evidence before Stephen confirms closure. Live discovery baseline on 2026-12-11: `00a8842c30894a7e9e89e743a89ab2764d17e7f2`. Historical first-push protection is Unknown. |
 | Q14 | Python (or chosen scripting runtime) availability and version: **G1 environment verification item**, not a G0 blocker. Observed 2026-12-06: `python` not found in the Git Bash shell on this machine (Windows alias only); not otherwise investigated | Stephen/Claude Code | G1 start |
 | Q15 | Rights-cleared evidence path for competitive doubles at approximately 3.5–5.0 | Antigravity investigates, Codex reviews feasibility, Stephen decides | G0 close |
 

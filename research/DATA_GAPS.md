@@ -51,3 +51,21 @@ Each criterion is a proposed evidence check. Stage A records metadata feasibilit
 | GAP-009 | Audit rating provenance, scale, date, uncertainty and linkage permissions. Report linkage completeness and coverage by rating band and independent player, and overlap or disagreement where self-report is compared with verified ratings. | RES-006 restricts standard access. Antigravity evaluates written partner terms and self-report evidence. |
 | GAP-010 | Estimate amateur and professional differences on common outcome/context definitions with uncertainty and a target-amateur holdout; check shifts and abstain outside supported groups. | Cross-sport or pro-only references provide methods only. Codex evaluates transport. |
 | GAP-011 | Obtain three distinct deliverables: reserved-data prediction scores and intervals, independent SME rubric ratings and agreement, and a separately authorized comparative benefit study with predeclared endpoint, effect and uncertainty. | Codex proposes prediction measures; Stephen defines SME review; later outcome-study owner to be assigned. |
+
+## Stage A documentary feasibility checks
+
+**Proposed decision.** For each gap, mark an evidence path documented only when publisher, depositor or prospective provider materials identify the fields below, the population or equipment, and the rights and privacy path for the intended use. Record the source, missing fields and owner. These checks can be made without opening data files. The earlier measurable closure criteria specify what a later empirical evaluation must demonstrate. All eleven gaps remain open for the full D-009 scope.
+
+| Gap | Minimum documentary evidence | Current disposition |
+|---|---|---|
+| GAP-001 | Ordered shots within a rally, shot class, placement, endpoint, skill band and intent provenance or explicit Unknown | Partial. DS-007/008 describe terminal events in pro play. Complete rated sequences remain unidentified. |
+| GAP-002 | Incoming context and observed next return or terminal state on the same play, with skill and holdout grouping keys | Partial. DS-008 provides a study of the final two shots. Target-domain coverage and evaluable group keys are Unknown. |
+| GAP-003 | Shared time and court coordinate system for ball and four players, contact/bounce labels and independently described timing and position checks | Partial. RES-004/005/012/017 provide methods. No candidate documents all required streams in target play. |
+| GAP-004 | Observable cue and movement onset, speed, acceleration and recovery definitions in the target task and population | Partial. DS-009 supplies upper-limb drill features. Cue, four-player movement and recovery are missing. |
+| GAP-005 | Height/reach measurement protocol and performance endpoint paired within subject | Partial. DS-002 supports general height reference. No target-cohort paired reach/performance source was verified. |
+| GAP-006 | Ball and surface identifiers, launch and spin conditions, timed flight/bounce references, coordinate calibration and repeatability | Partial. RES-019/DS-010 document repeated landings for two designs. Spin, rebound and separately identifiable coefficients remain open. |
+| GAP-007 | Same-contact launch speed, angles and spin, shot family, measurement uncertainty and skill band | Partial. DS-009 describes pose, DS-010 controlled landings. The pairing and launch fields are missing. |
+| GAP-008 | Prospectively documented intent, realized launch or placement and separately defined execution events from each attempt | Open. No verified source pairs elicited targets with the required measurements by skill. |
+| GAP-009 | Rating authority or self-report origin, observation date, permitted linkage to session and coverage by band | Open. RES-006 documents access restrictions. No permitted rated-rally linkage was verified. |
+| GAP-010 | Harmonized shot and outcome definitions in separately identified amateur and pro cohorts with a target holdout plan | Partial. DS-007/008 help define a pro comparator. A comparable amateur cohort is missing. |
+| GAP-011 | Separately identified predictive holdout, independent tactical review and comparative benefit protocol, each with endpoints | Partial. A validation design is proposed. Reserved target observations, an independent SME assessment and benefit evidence remain open. |
