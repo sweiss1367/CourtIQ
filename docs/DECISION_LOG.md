@@ -28,6 +28,9 @@ Entry template: `Status · Date · Proposed by · Context · Decision/recommenda
 | D-010 | Technology-neutral prediction contract | Approved (2026-12-06); condition closed 2026-12-06 | — (from review M3) | New |
 | D-011 | Privacy, uncertainty and accessibility requirement structure | Approved (2026-12-06) | — (from review M5) | New |
 | D-012 | Validation and evaluation-reservation principles | Approved (2026-12-06) | — (from review M4) | New |
+| D-013 | Competitive doubles evidence path and fallback | Proposed (2026-12-11) | Review | New |
+| D-014 | Predictive validation and identifiable-data safeguards | Proposed (2026-12-11) | Review | New |
+| D-015 | Minimal G1 profiling tooling | Proposed (2026-12-11) | Review | New |
 
 ---
 
@@ -82,3 +85,15 @@ Entry template: `Status · Date · Proposed by · Context · Decision/recommenda
 
 ### D-012 Validation principles
 - Evaluation data reserved before development-facing profiling (G1); leakage control by player/match/rally; baselines first; predictive accuracy distinguished from recommendation benefit; no inference of unplayed-shot outcomes from observational data alone (DEVELOPMENT_STANDARDS §6).
+
+### D-013 Competitive doubles evidence path and fallback
+
+**Proposed decision.** Prioritize a documented partner source with verified coverage of approximately 3.5–5.0 competitive doubles. If this fails, assess consented capture feasibility or narrow the supported scenarios and withhold unsupported recommendations. Stephen decides whether either route is viable before G0 closes. See the [data gaps](../research/DATA_GAPS.md).
+
+### D-014 Predictive validation and identifiable-data safeguards
+
+**Proposed decision.** Review the baseline, group holdout, calibration and selective coverage plan. Use distinct evidence for prediction, tactical plausibility and actual benefit. Approve the privacy controls and resolve roles, retention and transfer conditions before identifiable acquisition. Set numerical thresholds before G3 testing. See [G0 feasibility](../research/G0_FEASIBILITY.md).
+
+### D-015 Minimal G1 profiling tooling
+
+**Proposed decision.** In authorized G1, consider pinned Python standard-library tooling for CSV profiling, provenance manifests and deterministic checks. Confirm format suitability, runtime version and license before use. Evaluate other formats or dependencies separately. Application architecture remains governed by D-003. See [RES-007](../research/RESOURCE_REGISTRY.md).
