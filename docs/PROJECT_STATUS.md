@@ -32,7 +32,7 @@ Dataset acquisition, empirical profiling, technology selection, application impl
 **Approved G0 working scope (D-009):** competitive doubles; ≈3.5–5.0; skill-adaptive shot selection and opponent return prediction; personalized positioning recommendations; intuitive UX on four engines. Subject to G0 feasibility.
 
 **Still pending:**
-Independent Stage A review, the evidence path for rated amateur doubles, remaining proposed requirements, acceptance-criteria refinements and G0 completion approval.
+Claude Code formal independent review under D-004 and Stephen's Tier 3 approval, the evidence path for rated amateur doubles, remaining proposed requirements, acceptance-criteria refinements and G0 completion approval.
 
 ## Open Questions (owner, resolve by)
 | # | Question | Owner | Resolve by |
@@ -49,17 +49,17 @@ Independent Stage A review, the evidence path for rated amateur doubles, remaini
 | Q10 | Accessibility measurable criteria | Stephen approves; Codex/Claude Code draft | Before G4 start |
 | Q11 | ~~Fresh-session instruction-loading verification~~ Closed 2026-12-06 (all three clients PASS; D-006) | Stephen | Closed |
 | Q13 | ~~Specify and verify D-010 corrections~~ Closed 2026-12-06 (Codex verification PASS) | Codex | Closed |
-| Q12 | GitHub remote and branch protection: protection must **not block the first local commit**; configure before the first push to a shared remote or any merge | Stephen | Before first push/merge |
+| Q12 | GitHub remote and branch protection: protection must **not block the first local commit**; configure before the first push to a shared remote or any merge | Stephen | Before first push/merge. On 2026-12-11, the GitHub branch API reported `protected: false` and `protection.enabled: false` for `main`. The separate active-rules endpoint returned HTTP 403. Historical first-push protection is Unknown. Verify and resolve before any merge. |
 | Q14 | Python (or chosen scripting runtime) availability and version: **G1 environment verification item**, not a G0 blocker. Observed 2026-12-06: `python` not found in the Git Bash shell on this machine (Windows alias only); not otherwise investigated | Stephen/Claude Code | G1 start |
 | Q15 | Rights-cleared evidence path for competitive doubles at approximately 3.5–5.0 | Antigravity investigates, Codex reviews feasibility, Stephen decides | G0 close |
 
 ## Assumptions (unvalidated)
 - Suitable amateur-level (3.5–5.0 doubles) data may be scarce.
-- DUPR may serve as a rating input; access and terms unchecked.
-- Existing physics and movement models may be reusable; none evaluated.
+- DUPR standard terms restrict commercial service use and automated access. Separate partner rights, rating linkage and self-report validity remain open.
+- Existing physics and movement references were screened for feasibility. Target-domain parameter validity and downstream suitability remain unverified.
 
 ## Key Risks
 Amateur data scarcity; license/commercial limits; pro-to-amateur generalization; calibration; four-engine scope; instruction drift; player-data privacy; evaluation leakage.
 
 ## Next Recommended Action
-Stephen reviews the Stage A PR and the proposed data feasibility, validation and tooling decisions. The amateur data path and remaining G0 criteria require resolution before a completion decision. See [G0 feasibility](../research/G0_FEASIBILITY.md).
+Claude Code independently reviews the revised Stage A PR under D-004. Stephen evaluates the proposed decisions, evidence paths and remaining G0 criteria after review. See [G0 feasibility](../research/G0_FEASIBILITY.md).
