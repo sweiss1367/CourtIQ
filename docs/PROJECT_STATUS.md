@@ -1,9 +1,9 @@
 # Project Status
 
-Last updated: 2026-12-06 · Updated by: Claude Code · Only file recording current gate, authorizations and progress.
+Last updated: 2026-12-11 · Updated by: Codex · Only file recording current gate, authorizations and progress.
 
 ## Current Gate
-**Pre-G0.** Foundation complete. G0 is **not authorized to start**; G0 start authorization is separate and pending. Decision approvals and condition closures are not G0 authorization.
+**G0 in progress.** Stephen authorized Stage A discovery on 2026-12-11. G0 completion approval and G1 start authorization are pending.
 
 ## Authorizations Log
 | Date | Authorization | Scope | By |
@@ -13,15 +13,17 @@ Last updated: 2026-12-06 · Updated by: Claude Code · Only file recording curre
 | 2026-12-06 | Formal approval of D-001–D-012 (D-006, D-010 initially conditional); record in docs only | Not a gate authorization | Stephen |
 | 2026-12-06 | Close D-006/D-010 conditions: documentation corrections only (no research, installs, downloads, code, commits) | Not a gate authorization | Stephen |
 | 2026-12-06 | Close D-006 and D-010 conditions on verification evidence; finalize foundation documentation (no G0, installs, downloads, code, commits) | Not a gate authorization | Stephen |
+| 2026-12-11 | G0 start authorization | Stage A discovery only. Document findings and proposals on a branch for PR review. Separate approval required for implementation or advancing beyond Stage A. | Stephen |
 
 ## Completed
-- Governance and documentation initialized and revised after Codex review (uncommitted, unpushed). Independent Codex verification passed for D-006/D-010 (see Foundation Status). Files are untracked: not committed or pushed.
+- Foundation governance and documentation are tracked on main. Independent Codex verification passed for D-006/D-010 (see Foundation Status).
+- Initial Stage A source and feasibility review documented for independent review in [G0 feasibility](../research/G0_FEASIBILITY.md).
 
 ## Not Started
-Research, datasets, repository evaluation, technology selection, code, tests, models. No measured results exist.
+Dataset acquisition, empirical profiling, technology selection, application implementation, model tests and training remain unstarted. No measured research results exist.
 
 ## Foundation Status
-**Foundation documentation complete (2026-12-06).** All twelve decisions D-001–D-012 are approved with **no open conditions**; D-006 and D-010 conditions were closed by Stephen on the evidence in DECISION_LOG. **Ready for G0 authorization; G0 start authorization has not been issued and is pending Stephen.**
+**Foundation documentation complete (2026-12-06).** All twelve decisions D-001–D-012 are approved with **no open conditions**; D-006 and D-010 conditions were closed by Stephen on the evidence in DECISION_LOG. Stephen subsequently issued the scoped authorization above.
 
 - **D-006 closed:** Claude Code v2.1.334, Codex v0.174.0 and Antigravity CLI v1.5.25 each passed fresh-session loading verification (canary `CIQ-AGENTS-CANARY-1`, `docs/ROADMAP.md`, role rules). Antigravity uses the pointer rule `.agents/rules/research-role.md`.
 - **D-010 closed:** Codex final read-only verification PASS on all five checks (session `01a24d02-78c7-7bc3-ad3c-a71b5157dfe8`).
@@ -30,7 +32,7 @@ Research, datasets, repository evaluation, technology selection, code, tests, mo
 **Approved G0 working scope (D-009):** competitive doubles; ≈3.5–5.0; skill-adaptive shot selection and opponent return prediction; personalized positioning recommendations; intuitive UX on four engines. Subject to G0 feasibility.
 
 **Still pending:**
-G0 start authorization. Remaining Proposed requirements (those not tied to an approved decision). Gate acceptance-criteria refinements.
+D-004 review of the latest Stage A research additions and Stephen's Tier 3 approval, the evidence path for rated amateur doubles, remaining proposed requirements, acceptance-criteria refinements and G0 completion approval.
 
 ## Open Questions (owner, resolve by)
 | # | Question | Owner | Resolve by |
@@ -47,16 +49,17 @@ G0 start authorization. Remaining Proposed requirements (those not tied to an ap
 | Q10 | Accessibility measurable criteria | Stephen approves; Codex/Claude Code draft | Before G4 start |
 | Q11 | ~~Fresh-session instruction-loading verification~~ Closed 2026-12-06 (all three clients PASS; D-006) | Stephen | Closed |
 | Q13 | ~~Specify and verify D-010 corrections~~ Closed 2026-12-06 (Codex verification PASS) | Codex | Closed |
-| Q12 | GitHub remote and branch protection: protection must **not block the first local commit**; configure before the first push to a shared remote or any merge | Stephen | Before first push/merge |
+| Q12 | GitHub change control for private GitHub Free | Stephen | **Open.** Revised [D-016](DECISION_LOG.md#d-016-q12-controls-for-private-github-free) received a [targeted Claude Code review](https://github.com/sweiss1367/CourtIQ/pull/2#issuecomment-7629924096) at `4a1d84b` with C1–C5 resolved. Stephen’s decision and operational evidence remain pending. Proposed sequence: verify readiness before the first merge, obtain Stephen’s separate merge authorization, then verify the merge and recovery evidence before Stephen confirms closure. Live discovery baseline on 2026-12-11: `00a8842c30894a7e9e89e743a89ab2764d17e7f2`. Historical first-push protection is Unknown. |
 | Q14 | Python (or chosen scripting runtime) availability and version: **G1 environment verification item**, not a G0 blocker. Observed 2026-12-06: `python` not found in the Git Bash shell on this machine (Windows alias only); not otherwise investigated | Stephen/Claude Code | G1 start |
+| Q15 | Rights-cleared evidence path for competitive doubles at approximately 3.5–5.0 | Antigravity investigates, Codex reviews feasibility, Stephen decides | G0 close |
 
 ## Assumptions (unvalidated)
 - Suitable amateur-level (3.5–5.0 doubles) data may be scarce.
-- DUPR may serve as a rating input; access and terms unchecked.
-- Existing physics and movement models may be reusable; none evaluated.
+- DUPR standard terms restrict commercial service use and automated access. Separate partner rights, rating linkage and self-report validity remain open.
+- Existing physics and movement references were screened for feasibility. Target-domain parameter validity and downstream suitability remain unverified.
 
 ## Key Risks
 Amateur data scarcity; license/commercial limits; pro-to-amateur generalization; calibration; four-engine scope; instruction drift; player-data privacy; evaluation leakage.
 
 ## Next Recommended Action
-Stephen decides whether to issue G0 start authorization, with scope (Stage A discovery only: AGENTS.md §7). Not yet issued.
+Claude Code independently reviews the revised Stage A PR under D-004. Stephen evaluates the proposed decisions, evidence paths and remaining G0 criteria after review. See [G0 feasibility](../research/G0_FEASIBILITY.md).

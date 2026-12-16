@@ -2,7 +2,7 @@
 
 Skill-adaptive pickleball tactical intelligence. CourtIQ helps players choose where to hit, anticipate where the ball comes back, position with a partner, and understand why a strategy fits the matchup — adapting to the skill, physical traits, position and tendencies of all four players.
 
-**Status:** Pre-G0. Foundation documentation is complete and all twelve decisions are approved with no open conditions; G0 start authorization is pending. No application code, data or technology choices exist. Current gate and progress: [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md).
+**Project status** is recorded in [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md).
 
 ## Four Questions the App Answers
 1. Where should I hit?

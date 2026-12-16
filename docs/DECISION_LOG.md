@@ -28,6 +28,10 @@ Entry template: `Status · Date · Proposed by · Context · Decision/recommenda
 | D-010 | Technology-neutral prediction contract | Approved (2026-12-06); condition closed 2026-12-06 | — (from review M3) | New |
 | D-011 | Privacy, uncertainty and accessibility requirement structure | Approved (2026-12-06) | — (from review M5) | New |
 | D-012 | Validation and evaluation-reservation principles | Approved (2026-12-06) | — (from review M4) | New |
+| D-013 | Competitive doubles evidence path and fallback | Proposed (2026-12-11) | Review | New |
+| D-014 | Predictive validation and identifiable-data safeguards | Proposed (2026-12-11) | Review | New |
+| D-015 | Minimal G1 profiling tooling | Proposed (2026-12-11) | Review | New |
+| D-016 | Q12 controls for private GitHub Free | Proposed (2026-12-11) | Independent review pending | New |
 
 ---
 
@@ -82,3 +86,56 @@ Entry template: `Status · Date · Proposed by · Context · Decision/recommenda
 
 ### D-012 Validation principles
 - Evaluation data reserved before development-facing profiling (G1); leakage control by player/match/rally; baselines first; predictive accuracy distinguished from recommendation benefit; no inference of unplayed-shot outcomes from observational data alone (DEVELOPMENT_STANDARDS §6).
+
+### D-013 Competitive doubles evidence path and fallback
+
+**Proposed decision.** Compare partner access, consented capture and reduced evidence-supported output as three separate routes. Require documented rights and costs, rating provenance and representative 3.5–5.0 doubles coverage for the target scope, synchronized and linked fields where the inference requires them, an annotation feasibility plan and an independent holdout. Evaluate the professional point-ending records (DS-007/008), drill kinematics (DS-009) and controlled-landing lead (DS-010) at the level of the fields they document. For reduced output, make the evidenced limitation, retained use cases and withholding of unsupported personalized predictions explicit. Preserve D-009 unless Stephen approves a specific restriction. See [route comparison](../research/G0_FEASIBILITY.md#evidence-routes-for-d-013) and [gap criteria](../research/DATA_GAPS.md#proposed-measurable-closure-criteria).
+
+### D-014 Predictive validation and identifiable-data safeguards
+
+**Proposed decision.** Define target outputs, subgroup coverage, label agreement, missingness and withholding in advance. Reserve the untouched assessment cohort before development-facing profiling. Fit any probability calibration and select withholding thresholds on separate development groups, then freeze both before evaluation. Require disjoint cohorts for new-player claims and a separate temporal holdout for known-player claims. Evaluate calibration, proper scores and selective coverage against baselines. Use separate evidence for prediction, tactical plausibility and actual benefit. Treat linkable group keys as pseudonymous. Before identifiable acquisition, obtain Stephen's approval of concrete consent and venue rights, roles, storage, retention, deletion and transfers. Resolve numerical validation targets before G3. See [validation and privacy](../research/G0_FEASIBILITY.md#proposed-validation-plan).
+
+### D-015 Minimal G1 profiling tooling
+
+**Proposed decision.** Consider a pinned Python standard-library runtime for authorized G1 flat CSV, deterministic checks and provenance manifests. Verify the exact distribution, license, patch version and input schema before use. [Q14 in Project Status](PROJECT_STATUS.md#open-questions-owner-resolve-by) records the earlier Git Bash check that did not find Python and assigns runtime verification to G1 start. BMX_L is SAS transport and DS-007 is listed as SPSS .sav. Both formats are outside the CSV proposal. Prefer published aggregates for the current height reference. Review any parser or conversion route as a separate dependency proposal only if an approved source requires it. D-003 continues to govern architecture. See [RES-007](../research/RESOURCE_REGISTRY.md).
+
+### D-016 Q12 controls for private GitHub Free
+
+**Status: Proposed.** Stephen selected GitHub Free and private visibility. This proposal would replace Q12’s paid branch-protection requirement with a manual merge procedure and free safeguards. D-004 independent review, Tier 3 approval, and Stephen’s exclusive merge authority continue to apply. This proposal does not change permissions, enable workflows or resolve Q12.
+
+#### C1. Owner approval and independent review
+
+All changes to `main`, including reverts, go through an authorized topic branch and PR. Use the existing `feat/`, `fix/`, `docs/` and `research/` prefixes. D-004 sets the independent reviewer and review depth. For this Codex-authored Tier 3 change, Claude Code reviews the full PR head and records the full SHA, findings and disposition. Only Stephen can approve Tier 3 changes and personally merge.
+
+Stephen’s GitHub login has also been used to post agent work. Claude Code reported admin, maintain and push permissions in its review session. An agent with write access may be able to alter `main`, edit PR evidence, or post an apparent approval as Stephen. A GitHub author name, tool footer or PR comment alone cannot establish who approved the change.
+
+**Proposed approval record.** Stephen personally writes the approval in a paper ledger he controls, or in a file under an owner-only account or offline device outside every agent’s writable or synced storage. For simplicity, one ledger can hold both approval and merge evidence. Include the repository, PR, target branch, full base and reviewed head SHAs, independent reviewer/tool and review URL, scope of Stephen’s explicit approval, UTC date/time and owner record ID. A PR comment may cite that ID for traceability. Stephen checks the original himself. A copy in GitHub or a shared conversation cannot authorize a merge. Record decision approval, risk acceptance and permission to merge as separate entries or explicitly labeled decisions, even when recorded together. Approval of one does not confer the others.
+
+#### C2 and C3. Pre-merge readiness and recovery
+
+**Verified discovery baseline.** GitHub returned `00a8842c30894a7e9e89e743a89ab2764d17e7f2` for `main` on 2026-12-11. This is the expected starting value for the first walkthrough. Recording the SHA in this proposal establishes neither a recovery copy nor owner approval.
+
+After Stephen decides on D-016, he would complete the pre-merge checks below using PR #2 as a read-only walkthrough. Record each result with UTC time in the owner ledger. A pass makes the PR eligible for a **separate merge decision** while Q12 stays open. The first merge supplies the evidence for post-merge confirmation and closure. Neither the walkthrough nor a post-merge ledger entry requires editing the reviewed branch.
+
+| Pre-merge check | Evidence and pass condition |
+|---|---|
+| Authority and access | Stephen records his decision on D-016 and explicitly accepts the shared-login, direct-write and detection risks. He inspects owner-visible collaborators, apps, tokens/integrations and agent sessions. Each entry includes login or app name, human/agent/app, repository role and effective permissions, credential type and expiry (or none/unknown), access to owner records/recovery storage and last-reviewed date. Record no secrets. Account for every listed write-capable route and restrict access where feasible. Unresolved write access to the owner ledger or recovery copy fails this check. |
+| Recovery | Stephen keeps a full local clone or self-contained Git bundle in storage agents cannot write or delete. Keep the last verified `main` separately from the working checkout. From the recovery copy alone, restore into a fresh local directory and confirm `git rev-parse refs/heads/main` returns the full expected base SHA. Record the copy identifier, restored SHA and test date. Retain that known-good copy through post-merge verification. |
+| Review and baseline | Verify target `main`, open PR, D-004 review of the full current head, resolved conversations and disposition of every blocking finding. Compare the PR head and live `main` to the ledger via `gh pr view 2 --json baseRefName,headRefOid,state` and `git ls-remote origin refs/heads/main` from the CourtIQ checkout. Require exact full-SHA matches. On head change, obtain independent confirmation of the revised diff and fresh owner approval. On base change, reconcile it against the owner ledger, refresh the recovery copy and review the impact before recording fresh approval for the new pair. |
+| Walkthrough | Record the comparison results, reviewer and review URL, intended method, and which optional safeguards are enabled, tested or deferred. Demonstrate that comparing the live head with a deliberately different SHA yields a failed comparison without attempting a merge. A missing required item, stale SHA or unexplained change keeps readiness pending. |
+
+#### C4 and C5. Merge method and post-merge confirmation
+
+Once separately authorized, Stephen rechecks the base and approved head immediately before merging. Use a **standard two-parent merge commit** for every PR to preserve the approved development history. In the GitHub CLI, use `gh pr merge <PR> --merge --match-head-commit <full-approved-head-SHA>`; in the web UI, select **Create a merge commit** and verify the current head. Squash, rebase and automatic merges are outside the proposed procedure. The CLI guard protects only the head. GitHub Free leaves a race if the base moves between the check and merge.
+
+**Immediately after every merge, before another update to `main`, Stephen verifies the following:**
+
+1. Read `gh pr view <PR> --json state,baseRefName,headRefOid,mergeCommit,url`. Require state `MERGED`, base `main`, the approved head, and a merge commit SHA.
+2. Fetch the resulting history into a working checkout, leaving the last known-good recovery copy untouched. Compare `git ls-remote origin refs/heads/main` with the PR’s merge commit. Use `git show -s --format=%P <merge-SHA>` to require exactly two parents in order: the recorded pre-merge base first and the approved head second. Record all full SHAs, the method, result, UTC verification time and PR URL alongside the original approval record ID.
+3. On a pass, preserve a recoverable copy of the verified result and carry its SHA forward as the next baseline. On a mismatch, freeze merges, preserve the prior recovery copy and both sets of evidence, and have Stephen investigate before recovery or further merges. A reviewed revert is the normal recovery path. Rewriting history requires separate owner authorization.
+
+**Q12 closure test.** After the first authorized merge, Stephen may record Q12 closed only when all pre-merge checks and all post-merge comparisons have passed, the recovery copy for the verified result is demonstrably restorable, and the ledger records his explicit closure decision. Until then, record Q12 as open, including when pre-merge readiness has passed. Recheck the live baseline against the ledger before every merge, when write access changes, before G1 start and before any identifiable-data acquisition. At those latter milestones, recheck the access inventory, restore test and owner-only storage boundaries. Record the date and pass/fail result; investigate drift before relying on the controls.
+
+**Free safeguards and limits.** Prefer read-only or repository-scoped, expiring credentials where available. A repository write credential can bypass this procedure. A local pre-push hook is optional and covers only the checkout where it is installed. Web/API writes and `--no-verify` bypass it. Future, separately authorized advisory CI would use a read-only token and no secrets. PR changes can alter a workflow and a failed or skipped job cannot enforce the merge policy. Detection between comparisons may lag. The owner ledger, recovery copy and independent review are the core controls. Historical first-push protection remains Unknown.
+
+[GitHub branch protection availability](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) · [GitHub CLI merge options](https://cli.github.com/manual/gh_pr_merge)
