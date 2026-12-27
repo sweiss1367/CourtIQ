@@ -33,4 +33,4 @@ Stephen (product owner, final authority) · Claude Code (engineering) · OpenAI 
 Read [AGENTS.md](AGENTS.md) first. Governance is risk-proportional: minor changes get lightweight review; standard changes get independent review; high-impact changes (engine logic, data/privacy, dependencies, architecture, governance) also need a DECISION_LOG entry and Stephen's approval before merge (AGENTS.md §5). Stephen remains final approval authority.
 
 ## License
-Private repository; no outbound license (interim, D-007 approved).
+Public repository. No outbound license has been granted. See [D-007 and D-017](docs/DECISION_LOG.md#d-007-repository-posture). Do not commit credentials, identifiable player data, private research artifacts or restricted third-party materials.
